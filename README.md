@@ -5,7 +5,8 @@
 ---
 
 ## 1. Diagrama de Arquitectura (Alto Nivel)
-*(Nota: Aquí deben insertar la imagen del diagrama que corrigieron)*
+![WhatsApp Image 2026-03-19 at 6 18 56 PM](https://github.com/user-attachments/assets/11fa3acb-4234-4169-ad8b-eb6c6bdd45d7)
+
 `![Diagrama de Arquitectura](ruta-a-la-imagen.jpg)`
 
 **Breve explicación:**
