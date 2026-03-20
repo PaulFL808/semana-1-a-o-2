@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenid@s a Programación Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="welcome">¡Bienvenidos, a Programación Web!</h1>
+        <p class="message">Prepárense para un semestre lleno de aprendizaje, colaboración y creatividad.</p>
+        <div class="introduction">
+            <h2>Introducción</h2>
+            <p>En esta asignatura, exploraremos juntos el mundo del desarrollo web. Aprenderán a construir interfaces gráficas, desarrollar aplicaciones backend y frontend, y trabajar en equipo para crear soluciones innovadoras y funcionales.</p>
+        </div>
+        <div class="program">
+            <h2>Programa del Curso</h2>
+            <table>
+                <tr>
+                    <th>Unidad</th>
+                    <th>Contenido</th>
+                    <th>Horas</th>
+                </tr>
+                <tr>
+                    <td>Fundamentos de Aplicaciones Web</td>
+                    <td>HTML5, CSS3, Arquitectura Web</td>
+                    <td>16</td>
+                </tr>
+                <tr>
+                    <td>Fundamentos de Programación Backend</td>
+                    <td>JavaScript, Node.js, Seguridad</td>
+                    <td>32</td>
+                </tr>
+                <tr>
+                    <td>Fundamentos de Programación Frontend</td>
+                    <td>DOM, Eventos, WebSockets</td>
+                    <td>24</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="contact-form">
+            <h2>Formulario de Contacto</h2>
+            <p>¿Tienes dudas? Envíanos tu solicitud.</p>
+
+            <form action="/contacto" method="POST">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="asunto">Asunto:</label>
+                    <input type="text" id="asunto" name="asunto" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
