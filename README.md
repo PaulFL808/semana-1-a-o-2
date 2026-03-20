@@ -1,13 +1,15 @@
 # Kit de Arquitectura - Actividad 1.1: Programación Web
 
-**Integrantes:** [Nombres de los 3 integrantes]
+**Integrantes:** 
+Paul Ferrada, Felipe Labarca y Alonso
 
 ---
 
 ## 1. Diagrama de Arquitectura (Alto Nivel)
-![WhatsApp Image 2026-03-19 at 6 18 56 PM](https://github.com/user-attachments/assets/11fa3acb-4234-4169-ad8b-eb6c6bdd45d7)
 
-`![Diagrama de Arquitectura](ruta-a-la-imagen.jpg)`
+![WhatsApp Image 2026-03-19 at 7 41 38 PM](https://github.com/user-attachments/assets/b4931291-f29b-445a-948d-32fbad68629e)
+
+
 
 **Breve explicación:**
 La solución se organiza en una arquitectura cliente-servidor tradicional separada por responsabilidades. El **Cliente (Frontend)** renderiza la interfaz (HTML/CSS) y captura las interacciones del usuario. Este se comunica a través de peticiones HTTP (API REST) con el **Servidor (Backend)**, el cual concentra la lógica de negocio, valida los datos y se encarga de la comunicación con la **Base de Datos** para la persistencia de la información.
